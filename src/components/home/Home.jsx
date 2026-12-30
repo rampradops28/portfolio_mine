@@ -12,8 +12,8 @@ const Home = () => {
     const [typingSpeed, setTypingSpeed] = useState(150);
 
     const roles = [
-        'Software Developer',
-        'Full Stack Developer', 
+        'Backend Developer',
+        'Software Engineer',
     ];
 
     useEffect(() => {

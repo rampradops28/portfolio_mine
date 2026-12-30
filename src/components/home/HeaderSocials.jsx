@@ -8,7 +8,7 @@
 //                 <FaGithub />
 //             </a>  
 
-//             <a href='https://www.linkedin.com/in/ram-pradop-b81571259/' className='home__social-link' target='_blank' rel='noreferrer'>
+//             <a href='https://www.linkedin.com/in/rampradop28' className='home__social-link' target='_blank' rel='noreferrer'>
 //                 <FaLinkedinIn />
 //             </a>
 //         </div>
@@ -34,7 +34,7 @@ const HeaderSocials = () => {
 
     <section className="contactos" id="contactos"> 
         <div className="icons"> 
-            <a href="https://www.linkedin.com/in/ram-pradop-b81571259/" target="_blank" rel="noopener noreferrer" data-aos="zoom-in">
+            <a href="https://www.linkedin.com/in/rampradop28" target="_blank" rel="noopener noreferrer" data-aos="zoom-in">
                 <div className="layer">
                     <span></span>
                     <span></span>

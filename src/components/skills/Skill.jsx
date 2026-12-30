@@ -9,7 +9,7 @@ const skillIcons = {
   Python: 'python',
   TypeScript: 'typescript',
   HTML5: 'html5',
-  CSS3: 'css3',
+  CSS3: 'css',
   Markdown: 'markdown',
   React: 'react',
   SolidJS: 'solid',
@@ -33,13 +33,34 @@ const skillIcons = {
   Nodemon: 'nodemon',
   ESLint: 'eslint',
   Insomnia: 'insomnia',
+  FastAPI: 'fastapi',
+  SQLAlchemy: 'sqlalchemy',
+  Pydantic: 'pydantic',
+  Quarkus: 'quarkus',
+  'Spring Boot': 'springboot',
+  PostgreSQL: 'postgresql',
+  Redis: 'redis',
+  Infinispan: 'redhat',
+  Kafka: 'apachekafka',
+  Docker: 'docker',
+  Kubernetes: 'kubernetes',
+  // Zero-width space lets the long name wrap inside its card
+  'Open\u200BTelemetry': 'opentelemetry',
+  Grafana: 'grafana',
+  Prometheus: 'prometheus',
+  Keycloak: 'keycloak',
+  JWT: 'jsonwebtokens',
+  pytest: 'pytest',
+  'JUnit 5': 'junit5',
+  SonarQube: 'sonarqubeserver',
+  Maven: 'apachemaven',
 };
 
 const skillData = [
   {
     title: '🧠 Programming Languages',
     skills: [
-      'C', 'Java', 'JavaScript', 'Python', 'HTML5', 'CSS3' ,
+      'Python', 'Java', 'TypeScript', 'JavaScript', 'C', 'HTML5', 'CSS3',
     ],
   },
   {
@@ -52,12 +73,21 @@ const skillData = [
   {
     title: '⚙️ Backend Development',
     skills: [
+      'FastAPI', 'SQLAlchemy', 'Pydantic', 'Quarkus', 'Spring Boot',
       'NodeJS', 'Express.js', 'Socket.io',
     ],
   },
   {
-    title: '🗄️ Databases',
-    skills: ['MongoDB', 'MySQL'],
+    title: '🗄️ Databases, Caching & Messaging',
+    skills: ['PostgreSQL', 'MongoDB', 'MySQL', 'Redis', 'Infinispan', 'Kafka'],
+  },
+  {
+    title: '📈 Cloud-Native & Observability',
+    skills: ['Docker', 'Kubernetes', 'Open\u200BTelemetry', 'Grafana', 'Prometheus'],
+  },
+  {
+    title: '🔒 Security & Testing',
+    skills: ['Keycloak', 'JWT', 'pytest', 'JUnit 5', 'SonarQube'],
   },
   {
     title: '☁️ Hosting/Deployment',
@@ -66,7 +96,7 @@ const skillData = [
   {
     title: '🛠️ Tools & DevOps',
     skills: [
-      'Git', 'GitHub', 'Insomnia',
+      'Git', 'GitHub', 'Maven', 'Insomnia',
     ],
   },
 ];

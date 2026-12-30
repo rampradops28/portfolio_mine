@@ -22,7 +22,7 @@ const AboutBox = () => {
                     <i className="about__icon uil uil-briefcase-alt"></i>
                     <div>
                         <h3 className="about__title">Experience</h3>
-                        <span className="about__subtitle">3 Months Internship</span>
+                        <span className="about__subtitle">Backend Developer</span>
                         <span className="click-info">
                             <i className="uil uil-arrow-right"></i> Click here
                         </span>
@@ -39,7 +39,7 @@ const AboutBox = () => {
                     <i className="about__icon uil uil-award"></i>
                     <div>
                         <h3 className="about__title">Training</h3>
-                        <span className="about__subtitle">6 Months Web Dev</span>
+                        <span className="about__subtitle">Web Dev & Java</span>
                         <span className="click-info">
                             <i className="uil uil-arrow-right"></i>  Click here
                         </span>

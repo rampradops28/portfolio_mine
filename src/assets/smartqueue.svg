@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450" font-family="Segoe UI, Arial, sans-serif">
+  <rect width="800" height="450" fill="#1e2a4a"/>
+  <text x="400" y="130" fill="#fff" font-size="64" font-weight="700" text-anchor="middle">SmartQueue</text>
+  <text x="400" y="178" fill="#b9c4e0" font-size="26" text-anchor="middle">Virtual tokens. Live queue updates.</text>
+  <g font-size="30" font-weight="700" text-anchor="middle">
+    <rect x="130" y="240" width="160" height="90" rx="14" fill="#ffd15c"/><text x="210" y="296" fill="#1e2a4a">GEN-001</text>
+    <rect x="320" y="240" width="160" height="90" rx="14" fill="#33436f"/><text x="400" y="296" fill="#fff">CON-002</text>
+    <rect x="510" y="240" width="160" height="90" rx="14" fill="#33436f"/><text x="590" y="296" fill="#fff">CSH-003</text>
+  </g>
+</svg>

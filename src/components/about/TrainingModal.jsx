@@ -60,9 +60,28 @@ const TrainingModal = ({ isOpen, onClose }) => {
                             </div>
 
                             <div className="certification-details">
-                                <span className="certification-period">Completed in 2023</span>
+                                <span className="certification-period">Completed in 2024</span>
                                 <span className="certification-status">Successfully Certified</span>
                             </div>
+
+                            <a
+                                href="https://drive.google.com/file/d/1CBdaaAZTGepClmn_16lykjWfqt7Ra8ri/view"
+                                target="_blank"
+                                rel="noopener noreferrer"
+                                className="project-link"
+                            >
+                                View Certificate
+                            </a>
+                        </div>
+                    </div>
+
+                    <div className="section-divider"></div>
+
+                    <div className="experience-item">
+                        <div className="experience-header">
+                            <h4>Wipro Java Certification</h4>
+                            <span className="company-name">TalentNext</span>
+                            <span className="experience-duration">2025</span>
                         </div>
                     </div>
                 </div>

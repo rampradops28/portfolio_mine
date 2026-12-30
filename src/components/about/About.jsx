@@ -34,12 +34,12 @@ const About = () => {
                 <div className="about__data grid" data-aos="fade-left" data-aos-delay="200">
                     <div className="about__info">
                         <p className="about__description">
-                            Hello! I'm <span className="highlight">Rampradop</span>, a Computer Science and Design student based in Tamil Nadu, India.
+                            Hello! I'm <span className="highlight">Rampradop</span>, a Backend Developer from Tamil Nadu, India, with a B.E. in Computer Science and Design from Kongu Engineering College.
                             <br /><br />
-                            I'm passionate about <span className="highlight">full-stack web development</span> and enjoy transforming ideas into responsive and user-friendly web applications.
-                            With experience in the <span className="highlight">MERN stack</span> and a strong focus on clean UI/UX, I aim to build secure, real-time solutions that make a difference.
+                            I build <span className="highlight">microservices with Python and Java</span> and have worked on AI-assisted engineering and core banking products.
+                            My work covers REST and gRPC APIs, <span className="highlight">event-driven architecture</span>, distributed caching, observability and secure service identity.
                             <br /><br />
-                            I constantly explore new technologies and sharpen my skills through hands-on projects, internships, and hackathons.
+                            I care about reliable, well-tested systems, and I also build full-stack, real-time web apps with React and Node.js.
                         </p>
                         <div className="about__buttons">
                             <button className="btn" onClick={downloadResume} data-aos="zoom-in" data-aos-delay="300">

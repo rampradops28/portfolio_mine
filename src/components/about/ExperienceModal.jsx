@@ -1,6 +1,36 @@
 import React from 'react';
 import './ExperienceModal.css';
 
+const jobs = [
+    {
+        title: "Backend Developer",
+        company: "Zenteiq Aitech Innovations",
+        duration: "Sep 2026 – Dec 2026",
+        highlights: [
+            "Built distributed tracing, logging and metrics into a shared Python microservice framework with OpenTelemetry, giving services end-to-end visibility in Grafana",
+            "Extended tracing to Kafka events, Redis pub/sub, and AI agent and model calls",
+            "Created a one-command Docker Compose environment running about 10 microservices for end-to-end testing on a developer machine",
+            "Strengthened service authentication by deriving user identity from signed JWT claims",
+            "Designed an idempotency framework to prevent duplicate operations, and built its TypeScript SDK",
+            "Authored the design for a shared fault-tolerance library covering timeouts, retries, bulkheads and circuit breakers"
+        ],
+        technologies: ["Python", "TypeScript", "OpenTelemetry", "Grafana", "Kafka", "Redis", "PostgreSQL", "Keycloak", "Docker Compose", "Kubernetes"]
+    },
+    {
+        title: "Software Engineer Trainee",
+        company: "iCABO Global, Bengaluru",
+        duration: "Jan 2026 – Aug 2026",
+        highlights: [
+            "Developed 10+ REST API endpoints for core banking products with Java and Quarkus in a hexagonal architecture",
+            "Built gRPC services for internal communication and contributed to event-driven workflows",
+            "Cut repeated database queries by about 60% with Infinispan distributed caching",
+            "Raised unit test coverage to over 90% with JUnit 5 and Mockito",
+            "Automated regression testing with a YAML-driven framework, reducing manual validation effort by around 70%"
+        ],
+        technologies: ["Java", "Quarkus", "gRPC", "Infinispan", "JUnit 5", "Mockito", "SonarQube"]
+    }
+];
+
 const ExperienceModal = ({ isOpen, onClose }) => {
     if (!isOpen) return null;
 
@@ -46,6 +76,32 @@ const ExperienceModal = ({ isOpen, onClose }) => {
                 </div>
                 
                 <div className="modal-body">
+                    {jobs.map((job) => (
+                        <React.Fragment key={job.company}>
+                            <div className="experience-item">
+                                <div className="experience-header">
+                                    <h4>{job.title}</h4>
+                                    <span className="company-name">{job.company}</span>
+                                    <span className="experience-duration">{job.duration}</span>
+                                </div>
+
+                                <div className="experience-content">
+                                    <ul>
+                                        {job.highlights.map((highlight) => (
+                                            <li key={highlight}>{highlight}</li>
+                                        ))}
+                                    </ul>
+                                    <div className="tech-stack">
+                                        {job.technologies.map((tech) => (
+                                            <span key={tech}>{tech}</span>
+                                        ))}
+                                    </div>
+                                </div>
+                            </div>
+                            <div className="section-divider"></div>
+                        </React.Fragment>
+                    ))}
+
                     <div className="experience-item">
                         <div className="experience-header">
                             <h4>Web Developer Intern</h4>

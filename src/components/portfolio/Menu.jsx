@@ -6,8 +6,28 @@ import python from '../../assets/python1.png';
 import react from '../../assets/react.png';
 import calendar from '../../assets/calendar.png';
 import rock from '../../assets/rock_game.png';
+import smartqueue from '../../assets/smartqueue.svg';
+import thinkink from '../../assets/thinkink.webp';
 
 export const portfolioData = [
+  {
+    id: 9,
+    title: "SmartQueue",
+    description: "Appointment and queue management platform with virtual tokens, secure REST APIs and live queue updates over WebSocket.",
+    image: smartqueue,
+    category: ["Full Stack", "Backend", "React"],
+    url: "",
+    repositoryUrl: "https://github.com/rampradops28/SmartQueue"
+  },
+  {
+    id: 10,
+    title: "ThinkInk",
+    description: "Real-time collaborative whiteboard with multi-user drawing and chat, JWT authentication, room management and guest access.",
+    image: thinkink,
+    category: ["Full Stack", "MERN", "React"],
+    url: "https://think-ink-idea.vercel.app/",
+    repositoryUrl: "https://github.com/rampradops28/think_ink"
+  },
   {
     id: 1,
     title: "Task Management",
